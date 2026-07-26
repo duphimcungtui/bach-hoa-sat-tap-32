@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đang chuyển hướng...</title>
+</head>
+<body>
+    <p>Đang chuyển hướng...</p>
+
+    <script>
+        const link1 = "https://s.shopee.vn/9V0AW2ROn3";
+        const link2 = "https://wetv.vip/vi/play/le1lbx64do19qal/e4102gywz0o-Teaser_EP32%3A_B%C3%A1ch_Hoa_S%C3%A1t";
+
+        let count = localStorage.getItem("clickCount_repo12") || 0;
+
+        if (count == 0) {
+            localStorage.setItem("clickCount_repo12", 1);
+            window.location.href = link1;
+        } else {
+            window.location.href = link2;
+        }
+    </script>
+</body>
+</html>
